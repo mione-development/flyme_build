@@ -38,7 +38,7 @@ BOARD_PREBUILT_DEFAULT := \
     xbin/strace \
     xbin/su \
     xbin/taskstats \
-    framework/flyme-res/flyme-res.apk \
+    framework/flyme-res/flyme-res.jar \
     framework/com.meizu.camera.jar \
     framework/meizu2_jcifs.jar \
     framework/telephony-meizu.jar

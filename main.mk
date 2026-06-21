@@ -174,7 +174,7 @@ VENDOR_FRAMEWORK_APKS := $(patsubst %,$(VENDOR_SYSTEM)/%, \
     $(strip $(sort $(filter framework/%.apk, $(ALL_VENDOR_FILES)))))
 
 FRAMEWORK_APKS_TARGETS := $(patsubst %,$(OUT_SYSTEM)/%,\
-    $(strip $(sort $(filter framework/%.apk, framework/flyme-res/flyme-res.apk $(ALL_VENDOR_FILES)))))
+    $(strip $(sort $(filter framework/%.apk, $(ALL_VENDOR_FILES)) framework/flyme-res/flyme-res.jar)))
 
 
 $(BOARD_FRAMEWORK_APKS): $(PREPARE_SOURCE)

@@ -48,5 +48,13 @@ function custom_arm64
 	fi
 }
 
+function custom_flymeRes()
+{
+	if [ -f $BOARD_ZIP_DIR/system/framework/flyme-res/flyme-res.apk ]; then
+		mv $BOARD_ZIP_DIR/system/framework/flyme-res/flyme-res.apk $BOARD_ZIP_DIR/system/framework/flyme-res/flyme-res.jar
+	fi
+}
+
 custom_theme
 custom_arm64
+custom_flymeRes

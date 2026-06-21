@@ -9,8 +9,10 @@ function install_frameworks()
     [ ! -z $2 ] && options="$options -t $2"
     [ ! -z $3 ] && options="$options -p $3"
 
-    for res_apk in `find $1 -name "*.apk"`;
+    for res_apk in `find $1 \( -name "*.apk" -o -name "*.jar" \)`;
     do
+        unzip -l "$res_apk" resources.arsc >/dev/null 2>&1 || continue
+
         # TODO apktool 2.0
         $PORT_ROOT/tools/apktool if $options $res_apk
 
